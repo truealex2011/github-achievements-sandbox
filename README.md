@@ -8,3 +8,4 @@ Sandbox repository for GitHub profile achievements
 - PR 5: Pull Shark Bronze progress
 - PR 6: Pull Shark Bronze progress
 - PR 7: Pull Shark Bronze progress
+- PR 8: Pull Shark Bronze progress

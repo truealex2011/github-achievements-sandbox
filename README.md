@@ -4,3 +4,4 @@ Sandbox repository for GitHub profile achievements
 - PR 1: YOLO & Pull Shark progress
 - PR 2: Pull Shark unlocked
 - PR 3: Pair Extraordinaire co-authored commit
+- PR 4: Pull Shark Bronze progress
